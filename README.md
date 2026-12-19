@@ -7,6 +7,15 @@
 
 **LVLang** is an AI-native 16-bit machine bytecode ISA and zero-overhead C99 runtime engine specifically engineered for direct LLM-to-Runtime execution, bypassing 100% of human text syntaxes, text compilers, and AST parsers.
 
+> [!NOTE]
+> **Project Status — Right Idea, Wrong Time**
+>
+> The core idea behind LVLang is likely viable — **just not today and not in this era of LLMs**.
+>
+> As long as frontier models rely on fixed human-text BPE tokenizers (which split raw hex like `01x64` into multiple tokens instead of mapping 1 native function = 1 token) and don't allow native opcode vocabularies to be baked into pretraining, raw bytecode output costs more tokens and reliability than standard languages.
+>
+> This repository stays up as a C99 VM experiment and archive for the time when AI models natively speak structured, 1-token-per-function bytecode directly to a runtime.
+
 ---
 
 ## ⚡ Quick Start (Automated One-Line Installation)
